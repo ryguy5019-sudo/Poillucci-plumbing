@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Poillucci Plumbing | Pittsburgh, PA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    /* Reset & body */
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    /* Top nav bar */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background-color: #0b3c5d;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      z-index: 1000;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    nav .nav-buttons a {
+      color: white;
+      text-decoration: none;
+      margin-left: 15px;
+      font-weight: bold;
+      padding: 8px 12px;
+      border-radius: 4px;
+      transition: 0.3s;
+    }
+
+    nav .nav-buttons a:hover {
+      background-color: #f9a825;
+      color: black;
+    }
+
+    nav .call-now a {
+      background-color: #f9a825;
+      color: black;
+      padding: 8px 12px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav .call-now a:hover {
+      background-color: #ffca28;
+    }
+
+    /* Sections */
+    section {
+      height: 100vh; /* Full viewport height */
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+      color: white;
+    }
+
+    #home { background-color: #0b3c5d; }
+    #about { background-color: #1d4e89; }
+    #services { background-color: #1565c0; }
+    #contact { background-color: #0d47a1; }
+
+    h1, h2, h3 {
+      margin: 10px 0;
+    }
+
+    p {
+      max-width: 600px;
+      margin: 10px 0;
+    }
+
+    .service-box {
+      background: rgba(255,255,255,0.2);
+      padding: 20px;
+      margin: 10px;
+      border-radius: 8px;
+      width: 250px;
+    }
+
+    .services-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    footer {
+      background-color: #0b3c5d;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    @media (max-width: 600px) {
+      .services-container {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Top navigation bar -->
+  <nav>
+    <div class="call-now">
+      <a href="tel:14127825050">📞 Call Now: (412) 782-5050</a>
+    </div>
+    <div class="nav-buttons">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Home section -->
+  <section id="home">
+    <h1>Poillucci Plumbing, Inc.</h1>
+    <p>Licensed • Insured • 24/7 Emergency Plumbing Service</p>
+    <a href="tel:14127825050" style="background-color:#f9a825;color:black;padding:12px 20px;border-radius:5px;text-decoration:none;font-weight:bold;">Call Now</a>
+  </section>
+
+  <!-- About section -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      Poillucci Plumbing, Inc. is a family-owned plumbing company proudly serving Pittsburgh, PA and surrounding areas.
+      We provide honest pricing, fast response, and reliable plumbing solutions — from small leaks to major emergencies.
+    </p>
+  </section>
+
+  <!-- Services section -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services-container">
+      <div class="service-box">
+        <h3>🚨 Emergency Plumbing</h3>
+        <p>24/7 service for burst pipes, backups, and urgent plumbing issues.</p>
+      </div>
+      <div class="service-box">
+        <h3>🚿 Drain Cleaning</h3>
+        <p>Clog removal, hydro-jetting, and main line cleaning.</p>
+      </div>
+      <div class="service-box">
+        <h3>🔥 Water Heaters</h3>
+        <p>Repair, replacement, and installation of tank & tankless systems.</p>
+      </div>
+      <div class="service-box">
+        <h3>🕵️ Leak Detection</h3>
+        <p>Advanced leak detection to protect your home and foundation.</p>
+      </div>
+      <div class="service-box">
+        <h3>🚽 Sewer Services</h3>
+        <p>Camera inspections, repairs, and trenchless sewer solutions.</p>
+      </div>
+      <div class="service-box">
+        <h3>💧 Water Filtration</h3>
+        <p>Whole-home filters and water softener systems.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact section -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Phone:</strong> (412) 782-5050</p>
+    <p><strong>Email:</strong> info@poillucciplumbing.com</p>
+    <p><strong>Location:</strong> Pittsburgh, PA</p>
+    <a href="tel:14127825050" style="background-color:#f9a825;color:black;padding:12px 20px;border-radius:5px;text-decoration:none;font-weight:bold;">Call Now</a>
+  </section>
+
+  <footer>
+    <p>© 2026 Poillucci Plumbing, Inc. | Reliable • Honest • Local</p>
+  </footer>
+
+</body>
+</html>
